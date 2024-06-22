@@ -1,3 +1,4 @@
 # Changelog
 
 - 2024-06-22: wire up wallet connect
+- 2024-06-22: clean up unused imports
