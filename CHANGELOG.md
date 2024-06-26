@@ -4,3 +4,4 @@
 - 2024-06-22: clean up unused imports
 - 2024-06-22: add metadata generation script
 - 2024-06-24: reduce contract size
+- 2024-06-26: fix royalty calculation
