@@ -6,3 +6,4 @@
 - 2024-06-24: reduce contract size
 - 2024-06-26: fix royalty calculation
 - 2024-06-26: improve error handling in deploy script
+- 2024-06-26: update contract compiler
