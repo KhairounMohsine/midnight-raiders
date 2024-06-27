@@ -7,3 +7,4 @@
 - 2024-06-26: fix royalty calculation
 - 2024-06-26: improve error handling in deploy script
 - 2024-06-26: update contract compiler
+- 2024-06-27: refactor contract for gas efficiency
