@@ -10,3 +10,4 @@
 - 2024-06-27: refactor contract for gas efficiency
 - 2024-06-27: add CI workflow
 - 2024-06-28: fix nonce handling in mint
+- 2024-06-28: update contract compiler
