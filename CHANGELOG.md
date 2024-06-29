@@ -11,3 +11,4 @@
 - 2024-06-27: add CI workflow
 - 2024-06-28: fix nonce handling in mint
 - 2024-06-28: update contract compiler
+- 2024-06-29: bump dependency versions
